@@ -1,0 +1,75 @@
+/* To bring the whole page in the centre alignment */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f7f6;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+}
+
+/* main box of Calculator */
+.calculator {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+    width: 320px;
+}
+
+/* Screen of Calculator */
+#display {
+    width: 100%;
+    height: 60px;
+    background-color: #222;
+    border: none;
+    color: #fff;
+    text-align: right;
+    padding: 10px;
+    font-size: 2rem;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+/* to set the buttons in the layout of the grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* for the common styling of all the buttons */
+button {
+    padding: 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e0e0e0;
+    transition: background-color 0.2s;
+}
+
+/* Show Hover effect when mouse goes on the button */
+button:hover {
+    background-color: #d4d4d4;
+}
+
+/* Different colors for some special buttons */
+.btn-clear {
+    background-color: #ff5e5e;
+    color: white;
+}
+.btn-clear:hover {
+    background-color: #e04c4c;
+}
+
+.btn-equal {
+    grid-row: span 2; /* this button will take the space of two rows */
+    background-color: #2ecc71;
+    color: white;
+}
+.btn-equal:hover {
+    background-color: #27ae60;
+}
